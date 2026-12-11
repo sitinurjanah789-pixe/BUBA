@@ -57,7 +57,7 @@ Catatan: AJAX membaca `menu.json`, sehingga sebaiknya website dijalankan melalui
 
 ## Publikasi
 - Repository GitHub: [https://github.com/sitinurjanah789-pixe/BUBA]
-- Website: [Isi tautan GitHub Pages jika sudah dipublikasikan]
+- Website: [https://sitinurjanah789-pixe.github.io/BUBA/]
 - Video tutorial: [https://youtu.be/CFqSxCLuciA]
 
 ## Dokumentasi
